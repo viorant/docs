@@ -91,6 +91,17 @@ When an agent runs, the trace shows memory being read at the start and each `rem
 call as it happens, so you can see what it chose to keep. If a memory file can't be read,
 the run says so rather than continuing silently without it.
 
+## Vector memory (Enterprise)
+
+On Enterprise plans, an agent can also use a vector database for memory. Instead of
+injecting whole memory files into the run, the agent retrieves only the entries relevant
+to the task, which suits large knowledge bases and long-running agents.
+
+<Note>
+  Vector memory is available on Enterprise plans only. Contact the Viorant team to
+  enable it for your account.
+</Note>
+
 <Card title="Compose an agent" icon="bot" href="/masters/agent">
   Bind read and write sets on the agent canvas.
 </Card>
